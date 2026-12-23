@@ -1,0 +1,61 @@
+[
+  {
+    "file": "equal-delay.gif",
+    "width": 40,
+    "height": 30,
+    "durations_ms": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "file": "unequal-delay.gif",
+    "width": 64,
+    "height": 48,
+    "durations_ms": [
+      50,
+      200,
+      80,
+      120
+    ]
+  },
+  {
+    "file": "zero-delay.gif",
+    "width": 32,
+    "height": 32,
+    "durations_ms": [
+      0,
+      100,
+      100
+    ]
+  },
+  {
+    "file": "single-frame.gif",
+    "width": 24,
+    "height": 24,
+    "durations_ms": [
+      200
+    ]
+  },
+  {
+    "file": "two-color.gif",
+    "width": 16,
+    "height": 16,
+    "durations_ms": [
+      500,
+      500
+    ]
+  },
+  {
+    "file": "palette-256.gif",
+    "width": 48,
+    "height": 48,
+    "durations_ms": [
+      100,
+      100,
+      100,
+      100
+    ]
+  }
+]

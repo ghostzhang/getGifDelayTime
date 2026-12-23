@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>getGifDelayTime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hint-box"></div>
+  <div id="app-cont">
+    <div id="config-box">
+      <button id="bt-open-modefile" type="button">打开GIF文件</button>
+      <div class="set-op-box">
+        <span id="outencode"></span>
+        <button id="bt-about" type="button" class="link-btn">关于</button>
+      </div>
+    </div>
+    <div id="op-bar"></div>
+    <hr />
+    <div id="setup-box">
+      <form class="vertical" onsubmit="return false">
+        <div class="inner">
+          <div class="fields">
+            <label for="input_img_width">宽
+              <input type="text" id="input_img_width" readonly />
+            </label>
+            <label for="input_img_height">高
+              <input type="text" id="input_img_height" readonly />
+            </label>
+            <label for="input_img_times">总时长
+              <input type="text" id="input_img_times" readonly />s
+            </label>
+            <label for="input_img_space">单位
+              <input type="text" id="input_img_space" value="rpx" />
+            </label>
+            <label for="input_img_name">类名
+              <input type="text" id="input_img_name" value="classname" />
+            </label>
+          </div>
+          <div class="css-block">
+            <div class="css-head">
+              <label for="textarea_cssout_vertical">竖向雪碧图</label>
+              <button type="button" class="copy-btn" data-target="textarea_cssout_vertical" data-label="竖向雪碧图">复制</button>
+            </div>
+            <textarea name="cssoutVertical" id="textarea_cssout_vertical" cols="76" rows="10" spellcheck="false" readonly></textarea>
+          </div>
+          <div class="css-block">
+            <div class="css-head">
+              <label for="textarea_cssout_horizontal">横向雪碧图</label>
+              <button type="button" class="copy-btn" data-target="textarea_cssout_horizontal" data-label="横向雪碧图">复制</button>
+            </div>
+            <textarea name="cssoutHorizontal" id="textarea_cssout_horizontal" cols="76" rows="10" spellcheck="false" readonly></textarea>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div id="about-overlay" hidden>
+    <div class="about-card" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <h2 id="about-title">getGifDelayTime</h2>
+      <p class="about-version">版本 0.1.0</p>
+      <p>GIF 帧延迟解析与雪碧图 @keyframes CSS 生成工具</p>
+      <p class="about-copy">© 2018–2026 ghostzhang</p>
+      <p class="about-site">CSS森林 · cssforest.org</p>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
