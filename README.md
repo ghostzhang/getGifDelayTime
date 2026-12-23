@@ -43,7 +43,19 @@ npm run build    # 打包当前平台的安装包
 
 ## 自动构建
 
-仓库提供 `.github/workflows/build.yml`：在 GitHub 的 Actions 页面手动运行 Build，或推送 `v*` 标签时，会自动构建以下安装包并上传为该次运行的 Artifacts：
+仓库提供两个工作流：
+
+- `.github/workflows/build.yml`：在 GitHub 的 Actions 页面手动运行 Build，构建以下安装包并上传为该次运行的 Artifacts。
+- `.github/workflows/release.yml`：推送 `v*` 标签时自动构建，并创建对应的 GitHub Release，把各平台安装包作为 Release 附件上传。
+
+发布新版本时，先同步修改 `package.json` 和 `src-tauri/tauri.conf.json` 中的 `version`，提交推送后再推送同名标签（例如版本 `0.1.0` 对应标签 `v0.1.0`）：
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+构建平台：
 
 - macOS（Apple Silicon）
 - macOS（Intel）
