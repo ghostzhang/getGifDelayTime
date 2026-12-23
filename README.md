@@ -57,8 +57,7 @@ git push origin v0.1.0
 
 构建平台：
 
-- macOS（Apple Silicon）
-- macOS（Intel）
+- macOS（通用包，支持 Apple Silicon / Intel）
 - Linux x64
 - Windows x64
 

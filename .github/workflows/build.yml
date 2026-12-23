@@ -10,11 +10,8 @@ jobs:
       matrix:
         include:
           - platform: macos-latest
-            args: --target aarch64-apple-darwin
-            name: macos-arm64
-          - platform: macos-latest
-            args: --target x86_64-apple-darwin
-            name: macos-x64
+            args: --target universal-apple-darwin
+            name: macos-universal
           - platform: ubuntu-22.04
             args: ''
             name: linux-x64
