@@ -41,6 +41,17 @@ npm run build    # 打包当前平台的安装包
 
 `npm test` 用 `test/fixtures/` 里的 6 个 GIF 样本对照 `test/fixtures/expected.json`（由 Pillow 生成样本时记录的宽高与帧时长），并逐字检查两种参数下的 CSS 输出。样本可用 `python3 test/make_fixtures.py` 重新生成（需要 Pillow）。
 
+## 自动构建
+
+仓库提供 `.github/workflows/build.yml`：在 GitHub 的 Actions 页面手动运行 Build，或推送 `v*` 标签时，会自动构建以下安装包并上传为该次运行的 Artifacts：
+
+- macOS（Apple Silicon）
+- macOS（Intel）
+- Linux x64
+- Windows x64
+
+未配置代码签名，macOS / Windows 首次打开可能需要手动放行。
+
 ## 目录结构
 
 ```text
